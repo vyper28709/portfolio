@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', 'Sarabun', sans-serif;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.scroll-container {
+    margin-bottom: 30% !important;
+}
+
+.slide img {
+    width: 100%;
+}
+
+iframe {
+    height: 600px;
+}
+
+.spec-pdf {
+    height: 700px;
+}

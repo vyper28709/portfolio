@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chanodom Tannarat Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Chanodom Tannarat Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cv">CV/Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+
+        <!-- Page Header -->
+        <h1 class="h2 fw-bold mb-4">Chanodom Tannarat - Cartography &amp; GIS Web Portfolio</h1>
+
+        <!-- Hero Banner Carousel -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div id="heroCarousel" class="carousel slide" data-bs-ride="false">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active bg-dark"></button>
+                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" class="bg-dark"></button>
+                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" class="bg-dark"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="hero-slide">
+                                <img src="assets/lab1preview.jpeg" alt="Lab 1" class="hero-mask">
+                                <a href="#portfolio" class="btn btn-light border border-dark fw-semibold hero-btn">Explore Portfolio</a>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="hero-slide">
+                                <img src="assets/station.jpg" alt="Lab 2" class="hero-mask">
+                                <a href="#portfolio" class="btn btn-light border border-dark fw-semibold hero-btn">Explore Portfolio</a>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="hero-slide">
+                                <img src="lab3/assets/inspiration.png" alt="Lab 3" class="hero-mask">
+                                <a href="#portfolio" class="btn btn-light border border-dark fw-semibold hero-btn">Explore Portfolio</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon bg-dark rounded"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon bg-dark rounded"></span>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Portfolio Projects -->
+        <section id="portfolio">
+            <h2 class="h4 fw-bold mb-3">Featured Portfolio Projects</h2>
+
+            <div class="row g-4 mb-5">
+
+                <!-- Lab 1 -->
+                <div class="col-12 col-lg-4">
+                    <div class="box d-flex flex-column">
+                        <h3 class="h6 fw-bold mb-3">Lab 1: Story Map Challenge</h3>
+                        <img src="assets/lab1preview2.png" alt="Lab 1" class="card-thumb mb-3">
+                        <p>Drawing from my research and correspondance with Thailand's Fine Arts Department, we explore the unequal surveying practices and recent preservation rhetoric of Thailand's historic preserver.</p>
+                        <div class="mt-auto">
+                            <a href="lab1.html" class="btn btn-light border border-dark btn-sm fw-semibold">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lab 2 -->
+                <div class="col-12 col-lg-4">
+                    <div class="box d-flex flex-column">
+                        <h3 class="h6 fw-bold mb-3">Lab 2: Guided Tour Challenge</h3>
+                        <img src="assets/lab2summary.png" alt="Lab 2" class="card-thumb mb-3">
+                        <p>Come with me as we venture past the turnstiles of some of Bangkok's major train stations and take a trip down memory lane with the stations that made my life.</p>
+                        <div class="mt-auto">
+                            <a href="lab2.html" class="btn btn-light border border-dark btn-sm fw-semibold">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lab 3 -->
+                <div class="col-12 col-lg-4">
+                    <div class="box d-flex flex-column">
+                        <h3 class="h6 fw-bold mb-3">Lab 3: Styled Tileset Challenge</h3>
+                        <img src="assets/lab3preview.png" alt="Lab 3" class="card-thumb mb-3">
+                        <p>Building on the aesthetic motifs of Wiang Bua ceramics, I customize some of mapbox's stylized tilesets and present them in a unique experience.</p>
+                        <div class="mt-auto">
+                            <a href="lab3.html" class="btn btn-light border border-dark btn-sm fw-semibold">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About & CV/Resume -->
+        <div class="row g-4 mb-5">
+
+            <!-- About -->
+            <div class="col-12 col-lg-6 lock-col" id="about">
+                <div class="box lock-inner">
+                    <h2 class="h6 fw-bold mb-3">About</h2>
+                    <div class="about-text">
+                        <img src="assets/selfie.jpg" alt="Selfie" class="about-selfie rounded border">
+                        <p>My name is Chanodom Timothy Tannarat, though you can call me Tim for short. I come from Bangkok, Thailand, where I grew up fascinated by the ancient history around me. I consider myself an archaeologist first and foremost, with cartography, history and Southeast Asian studies coming second. I am a current student at the University of Wisconsin-Madison, where I am pursuing a B.S in Geographic Information Science (GIS) and Cartography and a B.A. in Asian Languages and Culture with a specialization in Southeast Asia.</p>
+                        <p>I am most interested in the archaeological and historical facets of mainland Southeast Asia -- in particular, Northern and Northeastern Thailand, as well as Laos and portions of Northwestern Vietnam and Southern Yunnan. In the past I have done research into and performed site analysis surveys to establish site hierarchies for Iron Age II East Iberian settlements and Northern Thai Wiang settlement patterns. Most recently, I have presented my findings on archaeological reconstructions of early Tai peer polities centered around the Ing and Kok-Lao river basins in Northern Thailand at the <a href="https://www.niu.edu/cots/index.shtml" target="_blank" rel="noopener noreferrer">2026 Council on Thai Studies</a>.</p>
+                        <p>Alongside spatial modeling, I make programs for archiving research material using Python OCR and computer-vision pipelines. Grounded in field training and academic research, I aim to continue into graduate research in historical archaeology following graduation, and am always open to collaborative projects in GIS, archaeology and mainland Southeast Asian studies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CV/Resume -->
+            <div class="col-12 col-lg-6" id="cv">
+                <div class="box d-flex flex-column">
+                    <div class="box-header">
+                        <h2 class="h6 fw-bold">CV/Resume</h2>
+                        <a href="assets/CV.pdf" target="_blank" class="d-none d-md-inline">Open PDF &nearr;</a>
+                    </div>
+                    <iframe src="assets/CV.pdf#toolbar=0&navpanes=0" class="pdf-viewer d-none d-md-block"></iframe>
+                    <a href="assets/CV.pdf" target="_blank" class="btn btn-light border border-dark btn-sm fw-semibold d-md-none mt-2">View CV PDF &nearr;</a>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer mt-auto">
+        <div class="container">
+            <p>
+                <a href="mailto:tannarat@wisc.edu">tannarat@wisc.edu</a> |
+                <a href="#">LinkedIn</a> |
+                <a href="#">GitHub</a> |
+                <span>&copy; 2026 Chanodom Tannarat</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lab 3: Styled Tileset Challenge</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Chanodom Tannarat Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="index.html#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#cv">CV/Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+
+        <!-- Page Header -->
+        <h1 class="h2 fw-bold mb-4">Lab 3: Styled Tileset Challenge</h1>
+
+        <!-- Interactive Mapbox Tileset Banner -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="banner">
+                    <iframe
+                        src="https://api.mapbox.com/styles/v1/tanwisc/cmwpqq9lm00ct01sabb3bhakt.html?title=copy&access_token=pk.eyJ1IjoidGFud2lzYyIsImEiOiJjbXdwbW0yd3EwMHdtMnpwejZ5cDNnbTFyIn0.pTe8zi6XJ3jzGOEUoxA3lQ&zoomwheel=true&fresh=true#15.5/48.859603/2.294132/-12.8/55"
+                        allowfullscreen>
+                    </iframe>
+                    <a href="lab3/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-light border border-dark fw-semibold banner-btn">
+                        Launch Mapbox Tileset
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Inspiration Board + Design Process & Spec Sheet -->
+        <div class="row g-4 mb-5">
+
+            <!-- Inspiration Board -->
+            <div class="col-12 col-lg-5">
+                <div class="box h-auto">
+                    <div class="box-header mb-3">
+                        <h2 class="h5 fw-bold">Inspiration Board</h2>
+                        <a href="lab3/assets/inspiration.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                    <img src="lab3/assets/inspiration.png" alt="Inspiration Board" class="img-fluid rounded border bg-white w-100">
+                    <p class="text-muted mt-2">Sayan Praicharnjit 2024. <em>Phayao Ceramics</em>. Bangkok: Archaeopen Centre.</p>
+                </div>
+            </div>
+
+            <!-- Design Process & Specification Sheet -->
+            <div class="col-12 col-lg-7 lock-col">
+                <div class="lock-inner gap-4">
+
+                    <div class="box h-auto">
+                        <h2 class="h5 fw-bold mb-3">Design Process & Exhibit Explanation</h2>
+                        <p>Drawing from my experience on having done research on the material culture of Phayao, as well as ceramic materials from kiln production sites like Wiang Bua, I went into this lab thinking that I could incorporate some of the color choices, stylistic elements, and motifs that these early Tai peoples implemented into their material culture. With that in mind, I went through Sayan Praicharnjit's summary paper and essentially picked out a range of diverse color sets from the ceramics he highlights. From there, I experimented with the visual hierarchy of these ceramic colors, particularly with the shades of green as the characteristic Phayao fish motif is commonly found on green glazed stoneware ceramics. Subsequently, the visual hierarchy reflected this green primacy, with its best expression being in the variable hues seen in the hillshade. The shift into more khaki-colored tans mixed with the very deep, rich gold motifs found on some ceramic plates and then other typical colorations such as blues for hydrology, as well as additional grays, reds and oranges were used to represent other features like economic and hospital areas.</p>
+                        <p>Additionally, I planned to take several of these motifs, such as the Phayao fish, and vectorize them for implementation as textures in the tileset. However, I quickly learned that such an implementation would not be feasible as Mapbox had deprecated its components feature. As a result, texture parameters such as instance intervals were not modifiable without manipulating the texture vector themselves, and as such could not be implemented. Unfortunately, the deprecation of components prevented many of my planned features from being implemented, though I still believe that the end result still serves as a strong lab submission.</p>
+                    </div>
+
+                    <div class="box flex-fill-box d-flex flex-column">
+                        <div class="box-header">
+                            <h3 class="h6 fw-bold">Specification Sheet</h3>
+                            <a href="lab3/assets/specsheet.pdf" target="_blank" class="d-none d-md-inline">Open PDF &nearr;</a>
+                        </div>
+                        <iframe src="lab3/assets/specsheet.pdf#toolbar=0&navpanes=0&view=FitH" class="pdf-viewer pdf-flex d-none d-md-block"></iframe>
+                        <a href="lab3/assets/specsheet.pdf" target="_blank" class="btn btn-light border border-dark btn-sm fw-semibold d-md-none mt-2">View Specification Sheet PDF &nearr;</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Scale & Geography Comparisons -->
+        <h2 class="h4 fw-bold mb-3">Scale &amp; Geography Comparisons</h2>
+
+        <!-- Geography Row -->
+        <div class="row g-3 mb-4">
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/background1.png" alt="Urban" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">Urban</p>
+                        <a href="lab3/assets/background1.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/background2.png" alt="Mountainous" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">Mountainous</p>
+                        <a href="lab3/assets/background2.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/background3.png" alt="Coastal/Riverine" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">Coastal/Riverine</p>
+                        <a href="lab3/assets/background3.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/background4.png" alt="Rural" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">Rural</p>
+                        <a href="lab3/assets/background4.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scale Row -->
+        <div class="row g-3 mb-5">
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/slide1.png" alt="Global Scale" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">Global Scale</p>
+                        <a href="lab3/assets/slide1.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/slide2.png" alt="Regional Scale" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">Regional Scale</p>
+                        <a href="lab3/assets/slide2.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/slide3.png" alt="City Scale" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">City Scale</p>
+                        <a href="lab3/assets/slide3.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="box p-3">
+                    <img src="lab3/assets/slide4.png" alt="Street Scale" class="img-fluid rounded border mb-2">
+                    <div class="box-header">
+                        <p class="fw-bold">Street Scale</p>
+                        <a href="lab3/assets/slide4.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Navigation -->
+        <div class="project-nav">
+            <a href="lab2.html">&larr; Lab 2: Guided Tour</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer mt-auto">
+        <div class="container">
+            <p>
+                <a href="mailto:tannarat@wisc.edu">tannarat@wisc.edu</a> |
+                <a href="#">LinkedIn</a> |
+                <a href="#">GitHub</a> |
+                <span>&copy; 2026 Chanodom Tannarat</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

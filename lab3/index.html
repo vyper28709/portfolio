@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Wiang Bua Ceramic Map</title>
+        
+        <link rel="stylesheet" href="lib/scrollmap.css">
+        <link rel="stylesheet" href="css/style.css">
+
+        <!--Open Sans & Sarabun-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="content">
+
+            <!--title block-->
+            <div class="row" background-size:contain;">
+                <div class="center title">
+                    <!--title text-->
+                    <h1>Wiang Bua Ceramic Aesthetic in Mapbox</h1>
+                    <p class="author">Chanodom Tannarat</p>
+                </div>
+            </div>
+
+            <!--intro block-->
+            <div class="row">
+                <div class="center">
+                    <p>
+                        Over August and September of this year, I was lucky enough to be able to conduct research with Thailand's Fine Arts Department
+                        in northern Thailand with regards to my thesis on early Phayao state-building. While there, I was able to visit and see many of the collections, 
+                        both public and private, of ceramic materials from across the north. Northern Thailand has a myriad of ceramic production centers. Wiang Kalong and
+                        Wiang Bua were the two most relevant to my thesis, but it was Wiang Bua whose's ceramics I was paying particular focus to in order to support
+                        the claims I was making in my thesis. As part of this, I collected several sources of Wiang Bua ceramic photography, some of which I used to 
+                        create this mapbox style.
+                    </p>
+                    <p>
+                    My goal with this style was to imprint some of the ceramic features into a stylized map utilizing Wiang Bua motifs, which I believe are some of the 
+                    more beautiful motifs present in northern Thai ceramic culture.
+                    </p>
+                </div>
+            </div>
+
+            <!--inspiration board-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/inspiration.png">
+                </div>
+                <div class="right">
+                    <p class="vert-center">
+                        Produced at Wiang Bua during the mid-late 13th century, these green and yellowish-green glazed stonewares are defined by their underglaze stamped, 
+                        incised and sgraffito decorations. The interior walls of the bowls are typically carved with radial grooves representing sun-rays or Dharmachakra 
+                        (Wheel of Law), framing each ceramic vessel as a cosmological model. At the center of the solar mandala, potters impresses auspicious mythical animals -- 
+                        such as the singha (mythical lion), fish, elephants, horses and phoenixes -- alongside unique spiral motifs. Together, these distinctive motifs reflect the
+                        cosmology and beliefs of early Northern Thailand, providing the earthy glaze palette and organic earthy textures that guided this map's design.
+                    </p>
+                </div>
+            </div>
+
+            <!--specsheet-->
+            <div class="row">
+                <div class="left">
+                    <iframe class="fit spec-pdf" src="assets/specsheet.pdf"></iframe>
+                </div>
+                <div class="right">
+                    <p class="vert-center">
+                        To accomplish the goal of translating the Wiang Bua ceramic aesthetic to Mapbox, considerations needed to be made in, first and foremost, feasibility.
+                        The specsheet highlights an idealized outcome of the transformation, including vectorized patterns derived from Wiang Bua ceramic rasters. This early
+                        objective was quickly deemed unfeasible on account of Mapbox's extremely limited pattern parameters, which prevented very necessary offset, size and count
+                        changes. Instead, the stylistic focus was shifted primarily towards color choices, with the aim being to synergistically combine the sometimes competing 
+                        visual hierarchies of certain Wiang Bua ceramics. 
+                    </p>
+                </div>
+            </div>
+
+            <!--location sidecar-->
+            <div class="scroll-container sm-margin">
+                <!--background images-->
+                <div class="background-item">
+                    <img src="assets/background1.png" data-slide="0" class="fit vert-center">
+                    <img src="assets/background2.png" data-slide="1" class="fit hidden">
+                    <img src="assets/background3.png" data-slide="2" class="fit hidden">
+                    <img src="assets/background4.png" data-slide="3" class="fit hidden">
+                </div>
+
+                <!--foreground text blocks-->
+                <div class="foreground-item">
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">
+                                Here in the heart of Bangkok, we highlight the contrast between the saturated landscape background and buildings with 
+                                the desaturated colorization of land use types and roadways, grids and intersections.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">
+                                Moving to the Chiang Mai basin, we showcase the interaction of land use types in the valley to the hillshade integration 
+                                making use of differences in color.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">
+                                Moving back to Bangkok, we highlight its estuary territory making use of aquaponic gardens and various
+                                flooded paddies to highlight variability in hydrological land use types.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">
+                                Finally, we move back to Phayao basin, where the Ing River is clearly visible and Kwan Phayao is showed as filled. In the south, although not visible at this scale,
+                                is Wiang Bua and the crafts origin of Wiang Bua ceramic materials found elsewhere in northern Thailand.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--scale slideshow-->
+            <div class="row">
+                <div class="center-wide">
+                    <!-- slideshow container -->
+                    <div class="slideshow-container">
+                        <!--slideshow content goes here-->
+                        <div class="slide">
+                            <img src="assets/slide1.png">
+                            <p class="caption">Global / zoomed-out view of the Wiang Bua ceramic style.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slide2.png">
+                            <p class="caption">Regional / mid-scale view centered on Northern Thailand.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slide3.png">
+                            <p class="caption">Large-scale view of the Lampang basin.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slide4.png">
+                            <p class="caption">Street-level / local view showing buildings and fine details.</p>
+                        </div>
+
+                        <!-- The dots/circles -->
+                        <div class="slideshow-dots">
+                            <span class="dot" id="0"></span>
+                            <span class="dot" id="1"></span>
+                            <span class="dot" id="2"></span>
+                            <span class="dot" id="3"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--mapbox tileset-->
+            <div class="row">
+                <div class="center-wide">
+                    <iframe class="fit" src="https://api.mapbox.com/styles/v1/tanwisc/cmwpqq9lm00ct01sabb3bhakt.html?title=copy&access_token=pk.eyJ1IjoidGFud2lzYyIsImEiOiJjbXdwbW0yd3EwMHdtMnpwejZ5cDNnbTFyIn0.pTe8zi6XJ3jzGOEUoxA3lQ&zoomwheel=true&fresh=true#15.5/48.859603/2.294132/-12.8/55"></iframe>
+                </div>
+            </div>
+
+            <!--credits-->
+            <div class="row no-margin">
+                <div class="center">
+                    <div class="credits">
+                        <p><b>Credits:</b></p>
+                        <p>Map created with Mapbox Studio</p>
+                        <p>Data from OpenStreetMap</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!--External Scripts-->
+        <script type="text/javascript" src="lib/scrollmap.js"></script>
+
+    </body>
+</html>

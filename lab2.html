@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lab 2: Guided Tour Challenge</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Chanodom Tannarat Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="index.html#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#cv">CV/Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+
+        <!-- Page Header -->
+        <h1 class="h2 fw-bold mb-4">Lab 2: Guided Tour Challenge</h1>
+
+        <!-- Metadata Strip -->
+        <div class="row g-3 mb-4">
+            <div class="col-6 col-lg-3">
+                <div class="box box-compact">
+                    <div class="fw-bold small">Mode of Travel</div>
+                    <p>BTS, Bangkok Skytrain</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="box box-compact">
+                    <div class="fw-bold small">Tour Duration</div>
+                    <p>~4 Hours</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="box box-compact">
+                    <div class="fw-bold small">Linear Sequence</div>
+                    <p>8 Stations</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="box box-compact">
+                    <div class="fw-bold small">Tech Stack</div>
+                    <p>ArcGIS StoryMaps</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guided Tour Banner -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="banner">
+                    <img src="assets/station.jpg" alt="Guided Tour Preview">
+                    <a href="https://arcg.is/0yr1111" target="_blank" rel="noopener noreferrer" class="btn btn-light border border-dark fw-semibold banner-btn">
+                        Launch Guided Tour
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sketch Map, Design Activity & Design Statement -->
+        <div class="row g-4 mb-5">
+
+            <!-- Sketch Map & Design Activity -->
+            <div class="col-12 col-lg-7 d-flex flex-column gap-4">
+
+                <!-- Stations Sketch Map -->
+                <div class="box h-auto">
+                    <div class="box-header">
+                        <h3 class="h6 fw-bold">Stations Sketch Map</h3>
+                        <a href="assets/Stations of my Life.png" target="_blank">Open Image &nearr;</a>
+                    </div>
+                    <div class="sketch-scroll">
+                        <img src="assets/Stations of my Life.png" alt="Sketch Map">
+                    </div>
+                </div>
+
+                <!-- Design Activity -->
+                <div class="box d-flex flex-column flex-grow-1">
+                    <div class="box-header">
+                        <h3 class="h6 fw-bold">Design Activity</h3>
+                        <a href="assets/Lab 2 Design.pdf" target="_blank" class="d-none d-md-inline">Open PDF &nearr;</a>
+                    </div>
+                    <iframe src="assets/Lab 2 Design.pdf#toolbar=0&navpanes=0" class="pdf-viewer pdf-compact flex-grow-1 d-none d-md-block"></iframe>
+                    <a href="assets/Lab 2 Design.pdf" target="_blank" class="btn btn-light border border-dark btn-sm fw-semibold d-md-none mt-2">View Design Activity PDF &nearr;</a>
+                </div>
+
+            </div>
+
+            <!-- Design Statement & Theme -->
+            <div class="col-12 col-lg-5">
+                <div class="box">
+                    <h2 class="h5 fw-bold mb-3">Design Statement &amp; Theme</h2>
+                    <p>Originally, I considered doing a tour of some of the archaeological sites I am very familiar with, have extensive resources on, and have read a lot of the literature about. However, many of these sites are very spaced apart, and it was not really possible to visit and experience all of them within a single day's worth of travel. Instead, I decided to pivot toward something more person and easier to put together than some of the other examples I had seen. This led me to the idea of train stations. I come from Bangkok, Thailand, where I grew up for most of my life, and I used the trains constantly to get around the city, so doing a tour of the different train stations and what to do around them seemed like a natural fit. One requirement of this lab, however, was the utilization of ArcGIS Field Maps, which would have required physically visiting each station to record their positions. Obviously, this would not have been feasible given we were in UW-Madison rather than Thailand. Fortunately, Prof. Roth adjusted the criteria to allow for students unable to physically visit their locations to provide some additional element. To satisfy this, I chose to follow the suggested addition of a recorded voice over, but ended up adding substantially more -- in a good way.</p>
+                    <p>At this point, the design elements of this project really started coming together. What I ended up doing was opening Google Earth and going into all eight of the railway and Skytrain stations I wanted to cover and -- using a recording software -- recorded myself exploring and touring the area around each station in Google Earth. Meanwhile,I was also explaining and reminiscing about why each station was important to me. I felt like a lot of similar projects might have gone the route of saying what is big, famous, or significant about these areas. But, in the most polite way possible, that is pretty basic. So, each of these eight videos goes through a station, why it is important to me, a couple of stories associated with it, and an exploration of the surrounding area. At the end of the StoryMap, I also added a little tidbit noting that because a reader is able to follow along with the map, you can pan around as the narration goes on to trace where I am going in the videos and see if you can keep up. Overall, I thought that all of these design elements, along with the theme of personalized reminiscing about these stations, came together very nicely for this lab submission.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Station Highlights -->
+        <h2 class="h4 fw-bold mb-3">Station Highlights</h2>
+        <div class="station-scroll mb-5">
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/G0HZolJOj4A" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Lopburi Railway Station</h3>
+                    <p>I’ve only ever visited this station twice in my life, both during the same round-trip to and from Lopburi, my hometown. Lopburi is one of the ancient capitals of Thailand, and is located several hours away from Bangkok. Despite its distance, Lopburi still holds a special place in my heart and is where I hope to live once I graduate from UW.</p>
+                </div>
+            </div>
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/T-LxElmCmzs" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Rangsit Railway Station</h3>
+                    <p>Rangsit Station is the nearest station accessible from my house in Pathum Thani province. Pathum Thani is not technically part of Bangkok, but it is included as part of its metropolitan area. Rangsit is always where every outing begins and where every outing ends thanks to its proximity to my home.</p>
+                </div>
+            </div>
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/YHtQ-RzxMyM" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Government Complex MRT Station</h3>
+                    <p>Government Complex MRT Station is the station directly adjacent to the Government Complex. Many government ministries and departments are headquartered here, and is where my dad worked for the last few years of his career. He and I would often meet here before either heading our separate ways for the day or before heading home together.</p>
+                </div>
+            </div>
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/-6fT4sCx6r4" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Krung Thep Aphiwat Central Terminal</h3>
+                    <p>Also colloquially called Bang Sue station, Aphiwat is the central terminal used to go to and from anywhere in the city. Aphiwat usually isn’t my final destination for any given trip, but it's certainly on the route.</p>
+                </div>
+            </div>
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/lfyee2mR1Wo" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Victory Monument BTS Station</h3>
+                    <p>Victory Monument didn’t always belong on any route that I usually took, but it did starting my sophomore year of high school when I had to start ROTC enlistment, which is mandatory to avoid being conscripted in Thailand. Surprisingly enough, Victory Monument isn’t actually near the training center. Instead, me and my friends would take a bus to and from the center in Din Daeng.</p>
+                </div>
+            </div>
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/wKKLih0GqjI" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Siam BTS Station</h3>
+                    <p>Siam is the place everybody who is anybody wants to be. It’s the practical center of Bangkok, and its proximity to everything makes it ideal for meeting up with friends, for work, or for family outings. The amount of hours I’ve probably waited in line during rush hour at this station probably exceeds all the time I’ve spent traveling on the rail lines combined.</p>
+                </div>
+            </div>
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/G-2eHV7KihY" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Hua Mak MRT Station</h3>
+                    <p>After a long night out, and maybe one too many drinks, Pranchai and his house near Hua Mak was always a good alternative to falling asleep on the train. This became such a common occurrence, Pranchai eventually set up a permanent spare bed for all to crash on.</p>
+                </div>
+            </div>
+
+            <div class="station-card">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/GTaEkMR1bY4" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-1">Bang Na BTS Station</h3>
+                    <p>Bang Na is the closest direct BTS station to Mega Bang Na, the most popular mall complex in Samut Prakan. This was usually the final destination of most of my trips, as most of my friends are in the Samut Prakan area.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Project Navigation -->
+        <div class="project-nav">
+            <a href="lab1.html">&larr; Lab 1: Story Map</a>
+            <a href="lab3.html">Lab 3: Styled Tileset &rarr;</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer mt-auto">
+        <div class="container">
+            <p>
+                <a href="mailto:tannarat@wisc.edu">tannarat@wisc.edu</a> |
+                <a href="#">LinkedIn</a> |
+                <a href="#">GitHub</a> |
+                <span>&copy; 2026 Chanodom Tannarat</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
